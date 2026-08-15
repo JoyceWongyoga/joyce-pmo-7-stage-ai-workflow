@@ -910,7 +910,7 @@ function ReuseSection() {
       </div>
 
       <div className="site-footer">
-        Joyce's PMO 7-Stage AI Workflow · v10.4 &nbsp;·&nbsp; 持续迭代中
+        Joyce PMO 7-Stage AI Workflow · v10.5 &nbsp;·&nbsp; 持续迭代中
       </div>
     </section>
   );

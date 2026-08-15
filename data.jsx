@@ -18,7 +18,7 @@ const PROJECT_CODES = ['α', 'β', 'γ', 'δ', 'ε', 'ζ', 'η', 'θ', 'ι', 'κ
 
 // ===== 首页 =====
 const HOME_DATA = {
-  eyebrow: "Joyce's PMO 7-Stage AI Workflow",
+  eyebrow: "Joyce PMO 7-Stage AI Workflow",
   title: (
     <>
       PMO 7 阶段 <em>AI 化</em>全流程
